@@ -67,3 +67,4 @@ Python and PARI/GP):
   contributions" paragraph describes each role. The reviews are AI-assisted reviews with independent computational
   replication, not peer review.
 - **License:** MIT ([LICENSE](LICENSE)).
+- **Contact:** wwwtim222@proton.me. Questions, corrections and literature references are welcome, by email or as a [GitHub issue](https://github.com/bigjokker/rank4-exact-three/issues).

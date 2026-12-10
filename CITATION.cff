@@ -17,6 +17,7 @@ abstract: >-
   rank-four theta fibres in general. No literature-priority claim is made.
 authors:
   - name: "bigjokker"
+    email: "wwwtim222@proton.me"
 type: software
 license: MIT
 version: "1.0.0"
